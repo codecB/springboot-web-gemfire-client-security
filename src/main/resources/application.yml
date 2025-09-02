@@ -1,0 +1,42 @@
+server:
+  port: 9090
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  data:
+    gemfire:
+    pool:
+      name: DEFAULT
+#      locators: localhost[10334]
+      locators: 172.29.72.43[42642]
+      subscription-enabled: true
+    cache:
+      name: geodeRestClientCache
+#  data:
+#    geode:
+#      cache:
+#        client:
+#          region:
+#            durable-client-id: spring-boot-client
+#            durable-client-timeout: 300
+#      locators:
+#        - host: localhost
+#          port: 10334
+
+#      pool:
+#        default:
+#          locators: localhost[10334]
+#          server-group: ""
+#          subscription-enabled: true
+
+#  session:
+#    data:
+#      pool:
+#        locators: localhost[10334]
+#  data:
+#    geode:
+#      pool:
+#        locators: localhost[10334]
